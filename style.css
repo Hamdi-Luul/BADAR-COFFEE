@@ -1,12 +1,27 @@
 /* =============GOOGLE FONTS============== */
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
 
-
+/* ===========GLOBAL STYLE========= */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
     font-family: "Inter", sans-serif;
+}
+
+/* COLORS PLATES */
+:root {
+    --main-color: #fff;
+    --alternative-bg: #f5f0e8;
+    --text-color: #211a16;
+    --acent-color: #6f4e37;
+    --logo: #3b2416;
+    --wite: #f4f4f4f4;
+    --rich-brown: #7b4b2a;
+}
+
+body {
+    background-color: var(--wite);
 }
 
 /* HEADERS */
@@ -17,6 +32,16 @@ h4,
 h5,
 h6 {
     font-family: "Montserrat", sans-serif;
+    color: var(--text-color);
+}
+
+a {
+    text-decoration: none;
+}
+
+button {
+    outline: none;
+    border: none;
 }
 
 /*==== hearder===== */
@@ -25,16 +50,18 @@ h6 {
     justify-content: space-between;
     align-items: center;
     padding: 1.25rem;
-    background-color: #333;
-    position: relative;
+    background-color: var(--main-color);
+    position: sticky;
+    top: 0;
     height: 70px;
+    z-index: 100;
 }
 
 /* logo=========== */
 .logo {
-    text-decoration: none;
     font-size: 1.5rem;
-    color: #fff;
+    font-weight: 700;
+    color: var(--logo);
 }
 
 
@@ -44,14 +71,18 @@ h6 {
     display: flex;
     list-style: none;
     padding: 1rem;
-    gap: 1.5rem;
+    gap: 2rem;
 }
 
 .navbar a {
-    text-decoration: none;
-    color: #fff;
-    font-size: 1.15rem;
+    color: var(--rich-brown);
+    font-size: 1rem;
     font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+    color: var(--text-color);
 }
 
 /* hamburger menu */
@@ -67,19 +98,109 @@ h6 {
     display: none;
 }
 
+
+/* HERO SECTON===================== */
+.hero-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 3rem;
+    padding: 3rem 5%;
+    min-height: 550px;
+    max-width: 1400px;
+    margin: auto;
+}
+
+.hero-left {
+    flex: 1;
+}
+
+.hero-right {
+    flex: 1;
+}
+
+#logo {
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 1rem;
+    font-weight: 600;
+    color: var(--acent-color);
+}
+
+.hero-left p {
+    font-size: 1rem;
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+    line-height: 1.6;
+    color: var(--text-color);
+    text-transform: capitalize;
+
+}
+
+.cta-btns {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin: 1rem 0;
+}
+
+.cta-btn {
+    padding: 0.75rem 1.6rem;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: var(--rich-brown);
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--main-color);
+    transition: background-color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.cta-btn:focus-visible {
+    outline: 2px solid var(--accent-color);
+    outline-offset: 3px;
+}
+
+.cta-btn:hover {
+    background-color: var(--acent-color);
+    transform: translateY(-2px);
+}
+
+.btn {
+    background-color: var(--text-color);
+}
+
+.hero-rigth img {
+    width: 100%;
+    object-fit: cover;
+    max-height: 450px;
+    border-radius: 12px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
 /*======= responsive design============ */
 @media (max-width:768px) {
     .hamburger {
         display: flex;
     }
-
     .hamburger span {
         width: 30px;
         height: 3px;
-        background-color: #fff;
+        background-color: var(--text-color);
         border-radius: 5px;
     }
-
     /* navbar */
     .navbar {
         display: none;
@@ -89,7 +210,7 @@ h6 {
         gap: 1rem;
         padding: 1rem;
         width: 100%;
-        background-color: #222;
+        background-color: var(--main-color);
     }
 
     .navbar ul {
@@ -100,4 +221,33 @@ h6 {
         display: block;
     }
 
+
+    /* hero section========= */
+    .hero-section {
+        flex-direction: column;
+        text-align: center;
+        padding: 2rem 1rem;
+        gap: 2rem;
+    }
+    .hero-left,
+    .hero-right {
+        width: 100%;
+    }
+    #logo {
+        margin: 0.75rem 0;
+    }
+    .hero-left p {
+        margin: 0.5rem 0;
+        line-height: 1.4;
+    }
+    .cta-btns {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    .hero-right img {
+        max-height: 350px;
+    }
+    .cta-btn {
+        padding: 0.65rem 1.2rem;
+    }
 }
