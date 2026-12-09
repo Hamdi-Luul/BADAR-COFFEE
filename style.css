@@ -23,7 +23,7 @@ html{
     scroll-behavior: smooth;
 }
 body {
-    background-color: var(--wite);
+ background-color: var(--main-color);
 }
 
 /* HEADERS */
@@ -178,7 +178,7 @@ section {
     background-color: var(--text-color);
 }
 
-.hero-rigth img {
+.hero-rigth img , .about-left img{
     width: 100%;
     object-fit: cover;
     max-height: 450px;
@@ -186,10 +186,11 @@ section {
 }
 
 /* ============ MENU SECTION====== */
-.menu-section{
+.menu-section, .about-section , .location-section{
     margin-top: 2rem;
+   
 }
-.menu-section h2 {
+.menu-section h2 , .about-section h2, .location-section h2{
     margin-bottom: 2.5rem;
     text-align: center;
     font-size: clamp(1.5rem, 4vw, 2.5rem);
@@ -242,6 +243,7 @@ section {
 }
 
 .add-to-cart {
+    position: relative;
     background-color: var(--acent-color);
     padding: 0.5rem 1rem;
     color: var(--main-color);
@@ -250,7 +252,27 @@ section {
     font-weight: 500;
     transition: color 0.3s ease-in transform 0.3s ease-in-out;
 }
-
+.tooltip{
+    position: absolute;
+    bottom: 150%;
+    left: -100%;
+    transform: translateY(-50%);
+    /* background-color: var(--main-color);
+    color: var(--acent-color); */
+    padding: 6px 1rem;
+    border-radius: 6px;
+    font-size: 0.25rem;
+    font-weight: 400;
+    white-space: nowrap;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s;
+    display:inline-block;
+}
+.add-to-cart:hover .tooltip{
+    opacity: 1;
+    visibility: visible;
+}
 .add-to-cart:hover {
     background-color: var(--rich-brown);
     transform: translateY(-3px);
@@ -262,8 +284,35 @@ section {
     object-fit: cover;
 }
 
+/* =========== about section===== */
+.about-section{
+    background-color: var(--alternative-bg);
+}
+.about-content , .location-content{
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+}
+.about-left , .location-rigth{
+    flex: 1;
+}
+.about-rigth, .location-left{
+    flex: 2;
+}
+.about-rigth h3{
+    font-size: clamp(1rem,5vw,2rem);
+    font-weight: 600;
+    margin: 1rem 0;
+    color: var(--text-color);
+}
+.about-rigth p{
+    font-size: clamp(0.75rem,5vw,1rem);
+    font-weight: 400;
+    margin: 1rem 0;  
+    line-height: 1.6;
+}
 
-
+/* =========== location section==== */
 
 
 
@@ -340,6 +389,15 @@ section {
     .menu-item{
         max-width: 400px;
     }
-
+/* ====== about section=== */
+.about-content{
+    flex-direction: column;
+}
+.about-left ,.about-rigth{
+    width: 100%;
+}
+.about-rigth p{
+    line-height: 1.2;
+}
 
 }

@@ -2,126 +2,204 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BADAR-COFFEE</title>
-    <!-- CSS FILE -->
-    <link rel="stylesheet" href="style.css">
-        <!-- fontawosome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>BADAR-COFFEE</title>
+   <!-- CSS FILE -->
+   <link rel="stylesheet" href="style.css">
+   <!-- fontawosome -->
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous" referrerpolicy="no-referrer" />
 
 </head>
 
 <body>
-    <!--============ HEADER SECTION============= -->
-    <header class="header">
-        <!-- LOGO -->
-        <a href="#hero" class="logo">Badar Coffee</a>
-        <!-- Checbox -->
-        <input type="checkbox" id="menu-toggle">
-        <!-- HAMBERGURE MENU -->
-        <label for="menu-toggle" class="hamburger">
-            <span></span>
-            <span></span>
-            <span></span>
-        </label>
-        <!-- NAVIGATION BAR -->
-         <nav class="navbar">
-            <ul>
-                <li><a href="#hero">Home</a></li>
-                <li><a href="#menu">Menu</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#contact">Contact Us</a></li>
-            </ul>
-         </nav>
-    </header>
-    <!-- ===========MAIN CONTENT=========== -->
-     <main>
+   <!--============ HEADER SECTION============= -->
+   <header class="header">
+      <!-- LOGO -->
+      <a href="#home" class="logo">Badar Coffee</a>
+      <!-- Checbox -->
+      <input type="checkbox" id="menu-toggle">
+      <!-- HAMBERGURE MENU -->
+      <label for="menu-toggle" class="hamburger">
+         <span></span>
+         <span></span>
+         <span></span>
+      </label>
+      <!-- NAVIGATION BAR -->
+      <nav class="navbar">
+         <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+         </ul>
+      </nav>
+   </header>
+   <!-- ===========MAIN CONTENT=========== -->
+   <main>
       <!-- === HERO SECTION=== -->
-       <section class="hero-section" id="hero">
-       <div class="hero-left">
-        <h2 id="logo">Badar Coffee</h2>
-        <p>Kusoo dhawaaw hoyga kofeeyga ee badar. ku bilaaw subaxdaada jawidagan iyo maskax furan.</p>
-        <div class="cta-btns">
-            <button class="cta-btn" onclick="location.href='#menu'">Dalbo Hada</button>
-            <button class="cta-btn btn">Nasoo Booqo</button>
-        </div>
-       </div>
-       <div class="hero-rigth">
-        <img src="images/hero.png" alt="a cup of coffee">
-       </div>
-       </section>
-       <!-- MENU SECTION -->
+      <section class="hero-section" id="home">
+         <div class="hero-left">
+            <h2 id="logo">Badar Coffee</h2>
+            <p>Kusoo dhawaaw hoyga kofeeyga ee badar. ku bilaaw subaxdaada jawidagan iyo maskax furan.</p>
+            <div class="cta-btns">
+               <button class="cta-btn" onclick="location.href='#menu'">Dalbo Hada</button>
+               <button class="cta-btn btn">Nasoo Booqo</button>
+            </div>
+         </div>
+         <div class="hero-rigth">
+            <img src="images/hero (2).jpg" alt="happy women drinking coffee">
+         </div>
+      </section>
+      <!-- MENU SECTION -->
 
-       <section class="menu-section" id="menu">
-        <h2>Noocyada kala duwan ee Coffee-ga.</h2>
-        <div class="menu-items">
+      <section class="menu-section" id="menu">
+         <h2>Noocyada kala duwan ee Coffee-ga.</h2>
+         <div class="menu-items">
             <!-- ==== item 1 -->
-             <div class="menu-item item-1">
-                <img src="images/coff3.png" alt="espresso-coffee">
-                <h4>Espresso</h4>
-                <div class="item-content">
-                    <span>$0.99</span>
-                    <button class="add-to-cart">
-                       <i class="fa-solid fa-cart-shopping"></i>
-                    </button>
-                </div>
-             </div>
+            <div class="menu-item item-1">
+               <img src="images/coff3.png" alt="espresso-coffee">
+               <h4>Espresso</h4>
+               <div class="item-content">
+                  <span>$0.99</span>
+                  <button class="add-to-cart">
+                     <i class="fa-solid fa-cart-shopping"></i>
+                     <span class="tooltip">Add To Cart</span>
+                  </button>
+               </div>
+            </div>
 
-                <!-- ==== item 2 -->
-             <div class="menu-item item-2">
-                <img src="images/coff1.png" alt="latte-coffee">
-                <h4>Late</h4>
-
-                <div class="item-content">
-                    <span>$1.60</span>
-                    <button class="add-to-cart">
-                       <i class="fa-solid fa-cart-shopping"></i>
-                    </button>
-                </div>
-             </div>
-
-             
-                <!-- ==== item 3 -->
-             <div class="menu-item item-3">
-                <img src="images/coff6.png" alt="americano-coffee">
-                <h4>Americano</h4>
-           
-                <div class="item-content">
-                    <span>$1.00</span>
-                    <button class="add-to-cart">
-                       <i class="fa-solid fa-cart-shopping"></i>
-                    </button>
-                </div>
-             </div>
-
-                    <!-- ==== item 4 -->
-             <div class="menu-item item-4">
-                <img src="images/coff2.png" alt="cappucinno-coffee">
-                <h4>Cappuccino</h4>
-           
-                <div class="item-content">
-                    <span>$1.99</span>
-                    <button class="add-to-cart">
-                       <i class="fa-solid fa-cart-shopping"></i>
-                    </button>
-                </div>
-             </div>
+            <!-- ==== item 2 -->
+            <div class="menu-item item-2">
+               <img src="images/coff1.png" alt="latte-coffee">
+               <h4>Late</h4>
+               <div class="item-content">
+                  <span>$1.60</span>
+                  <button class="add-to-cart">
+                     <i class="fa-solid fa-cart-shopping"></i>
+                     <span class="tooltip">Add To Cart</span>
+                  </button>
+               </div>
+            </div>
 
 
+            <!-- ==== item 3 -->
+            <div class="menu-item item-3">
+               <img src="images/coff6.png" alt="americano-coffee">
+               <h4>Americano</h4>
+               <div class="item-content">
+                  <span>$1.00</span>
+                  <button class="add-to-cart">
+                     <i class="fa-solid fa-cart-shopping"></i>
+                     <span class="tooltip">Add To Cart</span>
+                  </button>
+               </div>
+            </div>
+
+            <!-- ==== item 4 -->
+            <div class="menu-item item-4">
+               <img src="images/coff2.png" alt="cappucinno-coffee">
+               <h4>Cappuccino</h4>
+
+               <div class="item-content">
+                  <span>$1.99</span>
+                  <button class="add-to-cart">
+                     <i class="fa-solid fa-cart-shopping"></i>
+                     <span class="tooltip">Add To Cart</span>
+                  </button>
+               </div>
+            </div>
+
+         </div>
+
+
+      </section>
+
+      <!-- ===========ABOUT SECTION====== -->
+
+      <section class="about-section" id="about">
+         <h2>Sheeko Nagu Saabsan Anaga</h2>
+         <div class="about-content">
+            <div class="about-left">
+               <img src="images/about.jpg" alt="BADAR-COFFEE">
+            </div>
+
+            <div class="about-rigth">
+               <h3>BADAR COFFEE</h3>
+               <p>Badar coffee waxaa la aasaasay sanadka 2019-kii waa goobta coffeeya-da ugu imaaw
+                  Noocyada kala duwan ee coffeeya-da.
+                  sida Cappuccino coffee, Americano coffee iyo kuwo kale oo badan.
+               </p>
+               <button class="cta-btn more-btn">Wax Badan ka Ogow</button>
+            </div>
+
+         </div>
+
+
+      </section>
+
+      <!-- ====== LOCATION SECTION -->
+
+      <section class="location-section">
+         <h2>Nagu Soo Booqo goobteena</h2>
+
+         <div class="location-content">
+
+            <div class="location-left info">
+               <h3>Hel goobteena coffey-ga</h3>
+               <p>Nagu Soo Booqo Xarunteena Badar Coffee Oo Kutaal Bartamaha Magaalada.</p>
+
+               <div class="mobile">
+                  <i class="fa-solid fa-phone"></i>
+                  <span>+252 61 5 355 530</span>
+               </div>
+
+               <div class="email">
+                  <i class="fa-solid fa-envelope"></i>
+                   <span>Badar-coffee@gmail.com</span>
+               </div>
+
+               <div class="location">
+                  <i class="fa-solid fa-location-dot"></i>
+                   <span>123 Coffee Streat Mogdishu Somalia</span>
+               </div>
+
+               <div class="social-media">
+                  <h4>Follow Us:</h4>
+                  <div class="social-links">
+
+                     <i class="fa-brands fa-facebook-f"></i>
+
+                     <i class="fa-brands fa-instagram"></i>
+
+                     <i class="fa-brands fa-youtube"></i>
+
+                     <i class="fa-brands fa-x-twitter"></i>
+
+                  </div>
+               </div>
+
+            </div>
+
+
+            <div class="location-rigth">
+               <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d16327.799762107283!2d45.31273427413715!3d2.0985652079684396!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3d58425955ce6b53%3A0xbb20eaaa52cc59d9!2sMogadishu!5e0!3m2!1sen!2sso!4v1796837721142!5m2!1sen!2sso" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+
+            </div>
+
+         </div>
 
 
 
-        </div>
 
-
-       </section>
-
+      </section>
 
 
 
 
-     </main>
+   </main>
 
 </body>
 
