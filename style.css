@@ -19,7 +19,9 @@
     --wite: #f4f4f4f4;
     --rich-brown: #7b4b2a;
 }
-
+html{
+    scroll-behavior: smooth;
+}
 body {
     background-color: var(--wite);
 }
@@ -42,6 +44,7 @@ a {
 button {
     outline: none;
     border: none;
+    cursor: pointer;
 }
 
 /*==== hearder===== */
@@ -100,15 +103,20 @@ button {
 
 
 /* HERO SECTON===================== */
+section {
+    max-width: 1400px;
+    margin: auto;
+    padding: 3rem 5%;
+}
+
 .hero-section {
     display: flex;
     justify-content: space-between;
     align-items: center;
     gap: 3rem;
-    padding: 3rem 5%;
     min-height: 550px;
-    max-width: 1400px;
-    margin: auto;
+    background-color: var(--alternative-bg);
+
 }
 
 .hero-left {
@@ -148,7 +156,6 @@ button {
 .cta-btn {
     padding: 0.75rem 1.6rem;
     border-radius: 8px;
-    cursor: pointer;
     background-color: var(--rich-brown);
     font-size: 1rem;
     font-weight: 500;
@@ -178,12 +185,82 @@ button {
     border-radius: 12px;
 }
 
+/* ============ MENU SECTION====== */
+.menu-section{
+    margin-top: 2rem;
+}
+.menu-section h2 {
+    margin-bottom: 2.5rem;
+    text-align: center;
+    font-size: clamp(1.5rem, 4vw, 2.5rem);
+    font-weight: 600;
+    text-transform: capitalize;
+    color: var(--text-color);
+}
 
+.menu-items {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1rem;
+    justify-content: center;
+    align-items: center;
+}
 
+.menu-item {
+    background-color: var(--main-color);
+    max-width: 550px;
+    min-height: 300px;
+    padding: 2rem 1rem;
+    border-radius: 10px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease-in-out;
 
+}
 
+.menu-item:hover {
+    background-color: var(--alternative-bg);
+}
 
+.menu-item h4 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin: 1rem 0;
+}
 
+.menu-item .item-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 0.7rem;
+}
+
+.item-content span {
+    font-size: 1.25rem;
+    font-weight: 500;
+    color: var(--logo);
+    padding: 0.5rem 0;
+}
+
+.add-to-cart {
+    background-color: var(--acent-color);
+    padding: 0.5rem 1rem;
+    color: var(--main-color);
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 500;
+    transition: color 0.3s ease-in transform 0.3s ease-in-out;
+}
+
+.add-to-cart:hover {
+    background-color: var(--rich-brown);
+    transform: translateY(-3px);
+}
+
+.menu-item img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
 
 
 
@@ -195,12 +272,14 @@ button {
     .hamburger {
         display: flex;
     }
+
     .hamburger span {
         width: 30px;
         height: 3px;
         background-color: var(--text-color);
         border-radius: 5px;
     }
+
     /* navbar */
     .navbar {
         display: none;
@@ -229,25 +308,38 @@ button {
         padding: 2rem 1rem;
         gap: 2rem;
     }
+
     .hero-left,
     .hero-right {
         width: 100%;
     }
+
     #logo {
         margin: 0.75rem 0;
     }
+
     .hero-left p {
         margin: 0.5rem 0;
         line-height: 1.4;
     }
+
     .cta-btns {
         justify-content: center;
         flex-wrap: wrap;
     }
+
     .hero-right img {
         max-height: 350px;
     }
+
     .cta-btn {
         padding: 0.65rem 1.2rem;
     }
+
+    /* ==== menu section==== */
+    .menu-item{
+        max-width: 400px;
+    }
+
+
 }

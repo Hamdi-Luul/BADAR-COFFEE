@@ -7,13 +7,16 @@
     <title>BADAR-COFFEE</title>
     <!-- CSS FILE -->
     <link rel="stylesheet" href="style.css">
+        <!-- fontawosome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
 </head>
 
 <body>
     <!--============ HEADER SECTION============= -->
     <header class="header">
         <!-- LOGO -->
-        <a href="/" class="logo">Badar Coffee</a>
+        <a href="#hero" class="logo">Badar Coffee</a>
         <!-- Checbox -->
         <input type="checkbox" id="menu-toggle">
         <!-- HAMBERGURE MENU -->
@@ -25,35 +28,99 @@
         <!-- NAVIGATION BAR -->
          <nav class="navbar">
             <ul>
-                <li><a href="/">Home</a></li>
-                <li><a href="/">Menu</a></li>
-                <li><a href="/">About</a></li>
-                <li><a href="/">Contact Us</a></li>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact Us</a></li>
             </ul>
          </nav>
     </header>
     <!-- ===========MAIN CONTENT=========== -->
      <main>
       <!-- === HERO SECTION=== -->
-       <section class="hero-section">
-
+       <section class="hero-section" id="hero">
        <div class="hero-left">
         <h2 id="logo">Badar Coffee</h2>
         <p>Kusoo dhawaaw hoyga kofeeyga ee badar. ku bilaaw subaxdaada jawidagan iyo maskax furan.</p>
         <div class="cta-btns">
-            <button class="cta-btn">Dalbo Hada</button>
-             <button class="cta-btn btn">Nasoo Booqo</button>
+            <button class="cta-btn" onclick="location.href='#menu'">Dalbo Hada</button>
+            <button class="cta-btn btn">Nasoo Booqo</button>
         </div>
-
        </div>
-
-
        <div class="hero-rigth">
         <img src="images/hero.png" alt="a cup of coffee">
-
        </div>
+       </section>
+       <!-- MENU SECTION -->
+
+       <section class="menu-section" id="menu">
+        <h2>Noocyada kala duwan ee Coffee-ga.</h2>
+        <div class="menu-items">
+            <!-- ==== item 1 -->
+             <div class="menu-item item-1">
+                <img src="images/coff3.png" alt="espresso-coffee">
+                <h4>Espresso</h4>
+                <div class="item-content">
+                    <span>$0.99</span>
+                    <button class="add-to-cart">
+                       <i class="fa-solid fa-cart-shopping"></i>
+                    </button>
+                </div>
+             </div>
+
+                <!-- ==== item 2 -->
+             <div class="menu-item item-2">
+                <img src="images/coff1.png" alt="latte-coffee">
+                <h4>Late</h4>
+
+                <div class="item-content">
+                    <span>$1.60</span>
+                    <button class="add-to-cart">
+                       <i class="fa-solid fa-cart-shopping"></i>
+                    </button>
+                </div>
+             </div>
+
+             
+                <!-- ==== item 3 -->
+             <div class="menu-item item-3">
+                <img src="images/coff6.png" alt="americano-coffee">
+                <h4>Americano</h4>
+           
+                <div class="item-content">
+                    <span>$1.00</span>
+                    <button class="add-to-cart">
+                       <i class="fa-solid fa-cart-shopping"></i>
+                    </button>
+                </div>
+             </div>
+
+                    <!-- ==== item 4 -->
+             <div class="menu-item item-4">
+                <img src="images/coff2.png" alt="cappucinno-coffee">
+                <h4>Cappuccino</h4>
+           
+                <div class="item-content">
+                    <span>$1.99</span>
+                    <button class="add-to-cart">
+                       <i class="fa-solid fa-cart-shopping"></i>
+                    </button>
+                </div>
+             </div>
+
+
+
+
+
+        </div>
+
 
        </section>
+
+
+
+
+
      </main>
 
 </body>
