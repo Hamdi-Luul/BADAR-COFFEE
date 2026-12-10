@@ -192,14 +192,16 @@ section {
 /* ============ MENU SECTION====== */
 .menu-section,
 .about-section,
-.location-section , .contact-section {
+.location-section,
+.contact-section {
     margin-top: 2rem;
 
 }
 
 .menu-section h2,
 .about-section h2,
-.location-section h2 , .contact-section h2{
+.location-section h2,
+.contact-section h2 {
     margin-bottom: 2.5rem;
     text-align: center;
     font-size: clamp(1.5rem, 4vw, 2.5rem);
@@ -302,19 +304,22 @@ section {
 }
 
 .about-content,
-.location-content , .contact-info{
+.location-content,
+.contact-info {
     display: flex;
     align-items: center;
     gap: 3rem;
 }
 
 .about-left,
-.location-rigth ,  .contact-left {
+.location-rigth,
+.contact-left {
     flex: 1;
 }
 
 .about-rigth,
-.location-left,.contact-form {
+.location-left,
+.contact-form {
     flex: 2;
 }
 
@@ -326,7 +331,8 @@ section {
 }
 
 .about-rigth p,
-.location-left p , .contact-left p {
+.location-left p,
+.contact-left p {
     font-size: clamp(0.75rem, 5vw, 1rem);
     font-weight: 400;
     margin: 1rem 0;
@@ -407,34 +413,52 @@ section {
 
 
 /* =========== COUNTACT US SECTION=== */
-.contact-section{
+.contact-section {
     background-color: var(--alternative-bg);
 }
-.contact-left img{
+
+.contact-left img {
     width: 100%;
     object-fit: cover;
     border-radius: 10px;
 }
 
-.input-group{
+.input-group {
     display: flex;
     align-items: center;
     flex-direction: column;
     width: 100%;
     gap: 1rem;
 }
-.input-group .name , .email , .textArea{
+
+.input-group .name,
+.email,
+.textArea {
     display: flex;
     align-items: center;
     gap: 0.5rem;
     background-color: var(--main-color);
     padding: 1rem;
-     width: 70%;
-     border-radius: 6px;
+    width: 70%;
+    border-radius: 6px;
 
 }
 
-.input-group .name input, .email input ,  .textArea textarea{
+.textArea {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    border: 1px solid var(--text-color);
+    padding: 12px;
+    min-height: 100px;
+   resize: vertical;
+
+}
+
+
+.input-group .name input,
+.email input,
+.textArea textarea {
     background: none;
     outline: none;
     border: none;
@@ -533,14 +557,16 @@ section {
         line-height: 1.2;
     }
 
-/* LOCATION SECTION */
-.location-content{
-    flex-direction: column;
-    
-}
-.location-left, .location-rigth{
-    width: 100%;
-}
+    /* LOCATION SECTION */
+    .location-content {
+        flex-direction: column;
+
+    }
+
+    .location-left,
+    .location-rigth {
+        width: 100%;
+    }
 
 
 
