@@ -353,7 +353,7 @@ section {
     color: var(--logo);
 }
 
-.contact-info {
+.contact-us {
     margin: 1rem 0;
 }
 
@@ -463,10 +463,13 @@ section {
     outline: none;
     border: none;
 }
+.msg-btn{
+    background-color: var(--text-color);
+    width: 30%;
+}
 
 
-
-
+/* ============FOOOTER============ */
 
 
 /*======= responsive design============ */
@@ -568,9 +571,18 @@ section {
         width: 100%;
     }
 
-
-
-
+/* contact us section */
+.contact-info{
+    flex-direction: column;
+}
+.contact-left , .contact-form{
+    width: 100%;
+}
+.input-group .name,
+.email,
+.textArea , .msg-btn{
+    width: 100%;
+}
 
 
 }
