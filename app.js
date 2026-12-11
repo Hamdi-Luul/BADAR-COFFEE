@@ -7,3 +7,4 @@ navbarLinks.forEach(link=>{
         menuToggle.checked=false;
     });
 });
+
